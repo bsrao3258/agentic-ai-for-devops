@@ -102,3 +102,22 @@ Explore the [advanced SRE module](09-advanced-sre-agent/README.md), run the [off
 ### K-Agent v2 — relationship evidence (new)
 
 The Kubernetes module now includes an offline relationship-analysis milestone: match Service selectors to Pods in the same namespace, distinguish matched from Ready Pods, summarize Endpoints, and expose one-hop Pod owner references. Start with the [relationship demo](08-k-agent/relationship_demo.py), study the [relationship helper implementation](08-k-agent/relationship_graph.py), and run its [unit tests](08-k-agent/test_relationship_graph.py). These helpers are synthetic/offline today; live Kubernetes API integration and full owner-chain/timeline correlation remain future work.
+
+
+## 10 — OpenAI Dots for DevOps
+
+Learn how to prepare persistent AI-agent workflows for repository research, documentation, code review, and safe DevOps assistance. The module includes a step-by-step guide, conceptual diagrams (not fabricated product screenshots), an offline Python context-packet helper, exercises, and interview questions. Dots availability varies by account and region; the guide explains what to do if it is not visible.
+
+- [Open the Dots for DevOps module](10-dots/README.md)
+- [Context packet helper](10-dots/context_packet.py)
+- [Workflow architecture diagram](10-dots/assets/dots-workflow.svg)
+
+
+## 11 — Repository Intelligence Agent
+
+Build a local, read-only repository quality scanner that checks learning-folder README coverage, broken relative Markdown links, and source/test inventory. It produces an evidence-based Markdown report without uploading files or changing the repository.
+
+- [Repository Intelligence Agent guide](11-repository-intelligence-agent/README.md)
+- [Python scanner](11-repository-intelligence-agent/repo_inspector.py)
+- [Unit tests](11-repository-intelligence-agent/tests/test_repo_inspector.py)
+- [Workflow diagram](11-repository-intelligence-agent/assets/repository-intelligence-flow.svg)

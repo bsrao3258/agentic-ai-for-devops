@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="660" viewBox="0 0 1200 660" role="img" aria-labelledby="title desc">
+<title id="title">Conceptual ongoing AI agent workflow</title><desc id="desc">A human provides a task and safe context to an ongoing assistant, which researches and prepares a proposal. The human reviews and approves before a separate GitHub workflow applies changes.</desc>
+<rect width="1200" height="660" rx="28" fill="#0b1220"/>
+<text x="60" y="72" fill="#f8fafc" font-family="Arial,sans-serif" font-size="34" font-weight="700">From project context to reviewed change</text>
+<text x="60" y="110" fill="#94a3b8" font-family="Arial,sans-serif" font-size="18">Conceptual learning diagram — not a product UI or guarantee of automatic integrations</text>
+<g font-family="Arial,sans-serif">
+<rect x="55" y="205" width="220" height="150" rx="18" fill="#172554" stroke="#60a5fa" stroke-width="2"/>
+<text x="165" y="250" fill="#bfdbfe" text-anchor="middle" font-size="22" font-weight="700">Human</text><text x="165" y="285" fill="#e2e8f0" text-anchor="middle" font-size="16">Goal, constraints</text><text x="165" y="312" fill="#e2e8f0" text-anchor="middle" font-size="16">and approval</text>
+<rect x="345" y="205" width="220" height="150" rx="18" fill="#312e81" stroke="#a5b4fc" stroke-width="2"/>
+<text x="455" y="250" fill="#c7d2fe" text-anchor="middle" font-size="22" font-weight="700">Context pack</text><text x="455" y="285" fill="#e2e8f0" text-anchor="middle" font-size="16">README, conventions,</text><text x="455" y="312" fill="#e2e8f0" text-anchor="middle" font-size="16">tests, safe limits</text>
+<rect x="635" y="205" width="220" height="150" rx="18" fill="#064e3b" stroke="#34d399" stroke-width="2"/>
+<text x="745" y="250" fill="#a7f3d0" text-anchor="middle" font-size="22" font-weight="700">Ongoing agent</text><text x="745" y="285" fill="#e2e8f0" text-anchor="middle" font-size="16">Research, analyze,</text><text x="745" y="312" fill="#e2e8f0" text-anchor="middle" font-size="16">prepare proposal</text>
+<rect x="925" y="205" width="220" height="150" rx="18" fill="#4c1d95" stroke="#c4b5fd" stroke-width="2"/>
+<text x="1035" y="250" fill="#ddd6fe" text-anchor="middle" font-size="22" font-weight="700">Review gate</text><text x="1035" y="285" fill="#e2e8f0" text-anchor="middle" font-size="16">Diff, tests, risks,</text><text x="1035" y="312" fill="#e2e8f0" text-anchor="middle" font-size="16">explicit approval</text>
+<g stroke="#cbd5e1" stroke-width="3" fill="none"><path d="M275 280 H335"/><path d="M565 280 H625"/><path d="M855 280 H915"/><path d="M325 270 l10 10 -10 10 M615 270 l10 10 -10 10 M905 270 l10 10 -10 10"/></g>
+<rect x="345" y="455" width="510" height="115" rx="18" fill="#1e293b" stroke="#64748b" stroke-width="2"/>
+<text x="600" y="495" fill="#f8fafc" text-anchor="middle" font-size="22" font-weight="700">Separate GitHub workflow</text><text x="600" y="530" fill="#cbd5e1" text-anchor="middle" font-size="17">Branch → review → CI tests → approved merge</text>
+<path d="M1035 355 V410 H600 V445" stroke="#fbbf24" stroke-width="3" fill="none" stroke-dasharray="8 7"/>
+<path d="M590 435 l10 10 10 -10" stroke="#fbbf24" stroke-width="3" fill="none"/>
+<text x="875" y="402" fill="#fcd34d" font-size="15">Only after approval</text>
+<text x="60" y="620" fill="#94a3b8" font-size="15">Principle: agent prepares evidence and proposals; a human owns consequential decisions.</text>
+</g></svg>

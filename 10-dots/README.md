@@ -231,3 +231,26 @@ A product capability is provided by the platform. An integration is separately i
 ---
 
 **Next module idea:** Build a repository-aware review assistant that reads a project brief, checks a proposed diff, and produces a human-readable review report. Keep GitHub writes and production operations outside its scope until a separate security design is completed.
+
+
+## 11. Run and test the helper
+
+Copy the sample brief and edit it:
+
+**Windows PowerShell**
+```powershell
+Copy-Item .\\10-dots\\project_context.example.txt .\\10-dots\\project_context.txt
+python .\\10-dots\\context_packet.py .\\10-dots\\project_context.txt
+python -m unittest discover -s .\\10-dots\\tests -v
+```
+
+**Linux / WSL2**
+```bash
+cp 10-dots/project_context.example.txt 10-dots/project_context.txt
+python 10-dots/context_packet.py 10-dots/project_context.txt
+python -m unittest discover -s 10-dots/tests -v
+```
+
+Expected test summary: `Ran 4 tests ... OK`. The generated `10-dots/CONTEXT_PACKET.md` is intentionally a local working file; review it and do not commit it if it contains private project details.
+
+The redaction tests demonstrate only a few recognizable patterns. They are not a substitute for a dedicated secret scanner, DLP controls, or a human review.

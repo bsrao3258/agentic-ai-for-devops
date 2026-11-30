@@ -111,3 +111,13 @@ Learn how to prepare persistent AI-agent workflows for repository research, docu
 - [Open the Dots for DevOps module](10-dots/README.md)
 - [Context packet helper](10-dots/context_packet.py)
 - [Workflow architecture diagram](10-dots/assets/dots-workflow.svg)
+
+
+## 11 — Repository Intelligence Agent
+
+Build a local, read-only repository quality scanner that checks learning-folder README coverage, broken relative Markdown links, and source/test inventory. It produces an evidence-based Markdown report without uploading files or changing the repository.
+
+- [Repository Intelligence Agent guide](11-repository-intelligence-agent/README.md)
+- [Python scanner](11-repository-intelligence-agent/repo_inspector.py)
+- [Unit tests](11-repository-intelligence-agent/tests/test_repo_inspector.py)
+- [Workflow diagram](11-repository-intelligence-agent/assets/repository-intelligence-flow.svg)

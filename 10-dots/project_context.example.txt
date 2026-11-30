@@ -1,0 +1,8 @@
+PROJECT: Agentic AI for DevOps
+PURPOSE: Beginner-to-advanced learning repository.
+AUDIENCE: DevOps engineers learning Python and agentic AI.
+CURRENT_FOCUS: Dots concepts and safe GitHub workflows.
+TESTS: python -m unittest discover -s 07-devops-ai-project/tests -v
+RULES: Explain before acting. Prefer read-only analysis.
+APPROVAL: Never merge, push, deploy, or change infrastructure without explicit human approval.
+LIMITS: Educational examples; no production credentials or live-cluster access.
